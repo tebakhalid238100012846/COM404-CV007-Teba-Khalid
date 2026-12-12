@@ -117,3 +117,5 @@ The Colab notebook downloads the dataset, performs the fixed split, runs both me
 - Olivetti Faces dataset: [Scikit-learn documentation](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_olivetti_faces.html).
 - PCA and Linear Discriminant Analysis: [Scikit-learn documentation](https://scikit-learn.org/stable/).
 - Interactive interface: [Gradio documentation](https://www.gradio.app/docs).
+
+   **AI-tool disclosure:** AI tools were used as development assistance for code-organization suggestions, debugging support, and drafting documentation. The experiments were executed using the submitted implementation; the generated metrics, figures, model bundle, and failure examples are included in this repository. The student is responsible for understanding and explaining the implementation and its results.
