@@ -96,7 +96,7 @@ The Gradio simulator compares Eigenfaces and Fisherfaces predictions for selecte
 Nearest-neighbor distances and nearest-versus-second-nearest gaps are similarity indicators, not calibrated probabilities. Predictions for uploaded images are demonstrations; the reported accuracies refer only to the fixed 120-image held-out test set.
 
 - [Interactive simulator source (`app.py`)](./app.py)
-- [Google Colab notebook](./CV-007_Eigenfaces_vs_Fisherfaces_Colab.ipynb)
+- [Google Colab notebook]([./CV-007_Eigenfaces_vs_Fisherfaces_Colab.ipynb](https://colab.research.google.com/drive/1X011gUwY8m8OITV6YyJMVo5z_QkKxdWO?usp=sharing))
 
 ## 6. Implementation files
 
