@@ -1,0 +1,4 @@
+Method,Configuration,Test_Accuracy,Notes
+Eigenfaces (PCA + 1-NN),M=85 (selected by 5-fold CV on training set),0.9333333333333333,Held-out test accuracy at the training-CV-selected M
+Fisherfaces (PCA + LDA + 1-NN),"PCA=240, LDA=39",0.6416666666666667,Fixed requested pipeline
+Eigenfaces best observed test sweep,M=55,0.9333333333333333,Descriptive maximum over test curve; not used for model selection
