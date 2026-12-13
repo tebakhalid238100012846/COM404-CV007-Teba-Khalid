@@ -1,0 +1,20 @@
+[
+  {
+    "method": "Eigenfaces (CV-selected M=85)",
+    "test_pos": 0,
+    "global_idx": 3,
+    "true": 0,
+    "pred": 39,
+    "nearest_train_pos": 279,
+    "distance": 6.027709007263184
+  },
+  {
+    "method": "Eigenfaces (CV-selected M=85)",
+    "test_pos": 10,
+    "global_idx": 35,
+    "true": 3,
+    "pred": 39,
+    "nearest_train_pos": 277,
+    "distance": 5.3435845375061035
+  }
+]
