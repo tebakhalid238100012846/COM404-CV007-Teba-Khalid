@@ -145,7 +145,7 @@ python simulator/app.py --bundle results/model_bundle.joblib --results results -
 
 ### Google Colab
 
-Open `notebooks/CV-007_Eigenfaces_vs_Fisherfaces_Colab.ipynb` in [Google Colab]([https://colab.research.google.com/](https://colab.research.google.com/drive/1X011gUwY8m8OITV6YyJMVo5z_QkKxdWO?usp=sharing)) and run the notebook cells in order. The notebook downloads the dataset, performs the split and experiments, generates the contents of `results/`, launches the Gradio simulator, and provides a ZIP download of the results.
+Open `notebooks/CV-007_Eigenfaces_vs_Fisherfaces_Colab.ipynb` in ([https://colab.research.google.com/](https://colab.research.google.com/drive/1X011gUwY8m8OITV6YyJMVo5z_QkKxdWO?usp=sharing)) and run the notebook cells in order. The notebook downloads the dataset, performs the split and experiments, generates the contents of `results/`, launches the Gradio simulator, and provides a ZIP download of the results.
 
 ## 7. Repository contents
 
