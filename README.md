@@ -190,6 +190,8 @@ COM404-CV007-Taiba-Khalid/
 - **Dataset documentation:** [Scikit-learn — Olivetti Faces](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_olivetti_faces.html)
 - **Machine-learning methods:** [Scikit-learn documentation](https://scikit-learn.org/stable/), including PCA, Linear Discriminant Analysis, stratified splitting, and cross-validation.
 - **Interactive interface:** [Gradio documentation](https://www.gradio.app/docs)
+youtube video: (https://youtu.be/XUfxseOsbac)
+https://youtu.be/XUfxseOsbac?si=mxW4raStFOfb9rnO
 
 
 
